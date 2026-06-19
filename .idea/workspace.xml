@@ -4,13 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="618ab31d-d625-4929-ac72-2c0823eaa624" name="Changes" comment="Initialize project with setup for Docker, TailwindCSS, React Router, and basic structure">
-      <change afterPath="$PROJECT_DIR$/components/Navbar.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/app.css" beforeDir="false" afterPath="$PROJECT_DIR$/app/app.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/routes/home.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/routes/home.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/welcome/logo-dark.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/welcome/logo-light.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/app/welcome/welcome.tsx" beforeDir="false" />
+    <list default="true" id="618ab31d-d625-4929-ac72-2c0823eaa624" name="Changes" comment="Remove unused Welcome component, logos, and associated assets. Add Navbar and Button components. Update CSS structure and theme. Configure Prettier for consistent formatting.">
+      <change afterPath="$PROJECT_DIR$/lib/puter.action.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/type.d.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/root.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/app/root.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/components/Navbar.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/components/Navbar.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
     </list>
@@ -91,7 +90,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1781837567120</updated>
-      <workItem from="1781837567974" duration="2072000" />
+      <workItem from="1781837567974" duration="3652000" />
     </task>
     <task id="LOCAL-00001" summary="Initialize project with setup for Docker, TailwindCSS, React Router, and basic structure">
       <option name="closed" value="true" />
@@ -101,7 +100,15 @@
       <option name="project" value="LOCAL" />
       <updated>1781837783003</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Remove unused Welcome component, logos, and associated assets. Add Navbar and Button components. Update CSS structure and theme. Configure Prettier for consistent formatting.">
+      <option name="closed" value="true" />
+      <created>1781839822864</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1781839822864</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -109,6 +116,19 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Initialize project with setup for Docker, TailwindCSS, React Router, and basic structure" />
-    <option name="LAST_COMMIT_MESSAGE" value="Initialize project with setup for Docker, TailwindCSS, React Router, and basic structure" />
+    <MESSAGE value="Remove unused Welcome component, logos, and associated assets. Add Navbar and Button components. Update CSS structure and theme. Configure Prettier for consistent formatting." />
+    <option name="LAST_COMMIT_MESSAGE" value="Remove unused Welcome component, logos, and associated assets. Add Navbar and Button components. Update CSS structure and theme. Configure Prettier for consistent formatting." />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="javascript">
+          <url>file://$PROJECT_DIR$/app/root.tsx</url>
+          <line>31</line>
+          <properties lambdaOrdinal="-1" />
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
